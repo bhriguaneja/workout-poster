@@ -1,0 +1,103 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.intro {
+    text-align: center;
+    font-size: 1.2em;
+    margin-bottom: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.exercise {
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.exercise h2 {
+    color: #333;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.exercise p {
+    margin-bottom: 10px;
+}
+
+.exercise strong {
+    font-weight: 700;
+}
+
+.exercise img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px 5px 0 0;
+    margin-bottom: 15px;
+}
+
+.workout-plan {
+    background: #fff;
+    padding: 30px;
+    margin-top: 40px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.workout-plan h2, .workout-plan h3, .workout-plan h4 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.workout-plan h2 {
+    font-size: 2.5em;
+    text-align: center;
+}
+
+.workout-plan h3 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+
+.workout-plan h4 {
+    font-size: 1.4em;
+    color: #34495e;
+    margin-top: 20px;
+}
+
+.workout-plan p, .workout-plan ul, .workout-plan ol {
+    margin-bottom: 15px;
+    padding-left: 20px;
+}
+
+.workout-plan ul li, .workout-plan ol li {
+    margin-bottom: 8px;
+}
+
+.workout-plan ul li strong, .workout-plan ol li strong {
+    color: #34495e;
+}
